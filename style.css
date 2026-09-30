@@ -8,10 +8,17 @@
 }
 body {
     margin: 0px;
-    background: #000000;
+   /* old doo doo butter background
+   background: #000000;
     background: url(./media/bg.png), black;
     background-size:cover ;
-    background-attachment:scroll;
+    background-attachment:scroll;*/
+
+    /* Sexy gradient from long ago */
+background: rgb(255,202,97);
+background: -moz-linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
+background: -webkit-linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
+background: linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
     font-family: Arial, Helvetica, sans-serif;
         font-weight: 700;
 }
@@ -31,7 +38,7 @@ body {
    
 }
 .navbar {
-    background-color: rgba(68, 68, 68, 0.38);
+    background-color: rgba(8, 8, 8, 0.8);
     border-radius: 2em;
     position: sticky;
     margin-top: 1rem;
@@ -44,41 +51,42 @@ body {
     top:1em;
     z-index: 1000;
     max-width: 80rem;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     border-color:rgba(40, 40, 40, 0.4);
     border-width: 0.3rem;
     border-style: solid;
-    box-shadow: 0 0 10px rgb(0, 0, 0);
+    box-shadow: 0 0 5px rgb(5, 5, 5);
 }
 
 .navbar > button {
-    box-shadow: 0 0 5px rgb(0, 0, 0);
-    aspect-ratio: 4/1;
-    display: block;
-    cursor: pointer;
-    background: none;
-    background-blend-mode: normal;
-    border: solid 0.2rem rgba(49, 49, 49, 0.4);
-    border-radius: 2em;
-    margin: 0.2rem;
-    padding: 0.3rem;
-    line-height: 0.6rem;
-    width: 12vw;
-    padding-bottom: 0.5rem;
-    text-align: center; 
-            backdrop-filter: blur(10px);
+    box-shadow: 0 0 5px rgb(0, 0, 0)  !important;
+    aspect-ratio: 4/1  !important;
+    display: block  !important;
+    cursor: pointer  !important;
+    background: none  !important;
+    background-blend-mode: normal  !important;
+    border: solid 0.2rem rgba(49, 49, 49, 0.4)  !important;
+    border-radius: 2em  !important;
+    margin: 0.2rem  !important;
+    padding: 0.3rem  !important;
+    line-height: 1.2rem  !important;
+    width:17.2dvw !important;
+    padding-bottom: 0.5rem  !important;
+    text-align: center  !important; 
+            backdrop-filter: blur(20px)  !important;
 }
 .navbar > button.active {
-        box-shadow: 0 0 20px rgb(255, 255, 255);
-        backdrop-filter: blur(20px) ;
-    background-color: rgba(255, 255, 255, 1);
-      z-index: 1200;
+        box-shadow: 0 0 20px rgb(255, 255, 255)!important;
+        backdrop-filter: blur(20px) !important;
+    background-color: rgba(255, 255, 255, 1)!important;
+      z-index: 1200 !important;
 }
 .navbar > button:hover {
-    box-shadow: 0 0 20px rgb(255, 255, 255);
-        backdrop-filter: blur(20px);
-    background-color:  rgba(255, 255, 255, 1);
-    z-index: 1200;
+    box-shadow: 0 0 20px rgb(255, 255, 255) !important;
+        backdrop-filter: blur(20px) !important;
+    background-color:  rgba(255, 255, 255, 1) !important;
+    z-index: 1200 !important;
+        border: solid 0.2rem rgba(156, 154, 154, 0.4) !important;
 
 
 
@@ -126,13 +134,13 @@ fill: rgba(253, 145, 0, 1);
     width: 50%;
 }
 .content-div{
-    background-color: rgba(68, 68, 68, 0.38);
+    background-color: rgba(4, 4, 4, 0.8);
     border-radius: 2em;
     padding: 1em;
     margin: 0.4vw;
-    box-shadow: 0 0 10px rgb(0, 0, 0);
+    box-shadow: 0 0 5px rgb(5, 5, 5);
     color: white;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     border-color:rgba(40, 40, 40, 0.4);
     border-width: 0.3rem;
     border-style: solid;
@@ -141,15 +149,15 @@ fill: rgba(253, 145, 0, 1);
 }
 
 img, iframe, embed{
-    background-color: rgba(68, 68, 68, 0.38);
+    background-color: rgba(8, 8, 8, 0.8);
     border-radius: 2em;
     display: block;
     margin: auto;
     margin-bottom: 1rem;
-    box-shadow: 0 0 10px rgb(0, 0, 0);
+    box-shadow: 0 0 5px rgb(5, 5, 5);
     color: white;
-    backdrop-filter: blur(10px);
-    border-color:rgba(40, 40, 40, 0.4);
+    backdrop-filter: blur(20px);
+    border-color:rgba(40, 40, 40, 0.8);
     border-width: 0.1rem;
     border-style: solid;
     padding: 0.42rem;
@@ -277,7 +285,7 @@ a:hover {
     border-radius: 0.1em;
     overflow-inline: clip;
     padding: 5px;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
 }
 a:has(img){
     all:unset !important;
@@ -286,9 +294,9 @@ a:has(img){
 input { 
     border-radius: 2em;
     background-color: black;
-        box-shadow: 0 0 10px rgb(0, 0, 0);
+        box-shadow: 0 0 5px rgb(5, 5, 5);
     color: white;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     border-color:rgba(40, 40, 40, 0.4);
     border-width: 0.3rem;
     border-style: solid;
@@ -299,32 +307,49 @@ input {
     font-size: larger;
 
 }
-button, .collectiondiv {
+  .collectiondiv {
     color: white;
     box-shadow: 0 0 5px rgb(0, 0, 0);
     display:block;
     cursor: pointer;
     background: none;
+    aspect-ratio: 5/4;
+    height: 10rem;
+    background-blend-mode: normal;
+    border: solid 0.2rem rgba(49, 49, 49, 0.4);
+    border-radius: 2em;
+    margin: 0.3rem;
+    padding: 0.1rem;
+    text-align: center; 
+            backdrop-filter: blur(20px);
+}
+ button {
+    color: white;
+    box-shadow: 0 0 5px rgb(0, 0, 0);
+    display:block;
+    cursor: pointer;
+    background: none;
+
     background-blend-mode: normal;
     border: solid 0.2rem rgba(49, 49, 49, 0.4);
     border-radius: 2em;
     margin: 0.3rem;
     padding: 0.3rem;
-    line-height: 0.2rem;
     text-align: center; 
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(20px);
 }
 button > svg , button > div > svg{
     fill: white;
-    width: 2rem;
+    width: 1rem;
     aspect-ratio: 1/1;
-    margin: 0.05rem;
+    margin: 0.1rem;
     
 }
 button  > p , button > div > p{
     color: white;
     font-size: 1rem;
      font-weight:900;
+    margin: 0.1rem;
    
 }
 button > div {
@@ -358,7 +383,9 @@ button:hover > p ,button:hover > div > p ,  .collectiondiv:hover:has(p){
     }
     .column {
     display: block;
+
 }
+
 .column > .content-div {
     width: unset;
 }
@@ -370,7 +397,7 @@ button:hover > p ,button:hover > div > p ,  .collectiondiv:hover:has(p){
         margin-left: auto;
         margin-right: auto;
         bottom: 0;
-        position: fixed;
+        position:fixed;
         left: 50%;
         transform: translateX(-50%);
         top:unset;
@@ -393,6 +420,7 @@ button:hover > p ,button:hover > div > p ,  .collectiondiv:hover:has(p){
     }
     .navbar > button > p {
         font-size: 3vw;
+        line-height: 3vw;
     }
     #status {
         width: unset !important;

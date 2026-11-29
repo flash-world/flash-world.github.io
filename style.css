@@ -6,6 +6,10 @@
     font-family: coolvec;
     src: url(./fonts/CoolveticaRg.otf);
 }
+@font-face {
+    font-family: comicsans;
+    src: url(./fonts/COMIC.TTF);
+}
 body {
     margin: 0px;
    /* old doo doo butter background
@@ -19,15 +23,15 @@ background: rgb(255,202,97);
 background: -moz-linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
 background: -webkit-linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
 background: linear-gradient(180deg, rgba(255,202,97,1) 0%, rgba(255,193,41,1) 3%, rgba(252,163,0,1) 39%, rgba(215,128,0,1) 73%, rgba(217,132,0,1) 100%);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: comicsans , sans-serif;
         font-weight: 700;
 }
 .navbar > button > svg {
     fill: white;
-    width: 4vh;
-    min-width: 2rem;
+    width: 3vh;
+    min-width: 1.5rem;
     aspect-ratio: 1/1;
-    margin-bottom: -0.6rem;
+    margin-bottom: -0.2rem;
 
 
 }
@@ -205,7 +209,7 @@ h1 {
     text-align: left;
     display: block;
     max-width: 70%;
-    font-family: 'Coolvec';
+    font-family: coolvec;
     font-weight: 400;
 }
 h3 {
@@ -218,7 +222,7 @@ h3 {
     text-align: left;
     display: block;
     max-width: 90%;
-    font-family: 'Coolvec';
+    font-family: coolvec;
     font-weight: 400;
 }
 .content-div > p , li {
@@ -227,7 +231,7 @@ h3 {
     max-width: 70%;
     margin: auto;
     text-align: left;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: comicsans , sans-serif;
     font-weight: 700;
     text-shadow: 0 0 5px rgb(0, 0, 0);
 }
@@ -244,7 +248,7 @@ li > p {
     max-width: 90%;
     font-size: 1.2rem;
     text-align: left;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: comicsans , sans-serif;
     font-weight: 700;
     text-shadow: 0 0 5px rgb(0, 0, 0);
 
@@ -262,7 +266,7 @@ ol {
     max-width: 70%;
     margin: auto;
     text-align: left;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: comicsans , sans-serif;
     font-weight: 800;
 }
 hr {
@@ -402,7 +406,7 @@ button:hover > p ,button:hover > div > p ,  .collectiondiv:hover:has(p){
         transform: translateX(-50%);
         top:unset;
         z-index: 1000;
-        border-radius: 2em;
+        border-radius: 1.5em;
      
     }
     .content-div {
@@ -410,18 +414,21 @@ button:hover > p ,button:hover > div > p ,  .collectiondiv:hover:has(p){
         margin-bottom: 2em !important;
     }
     .navbar > button {
-        border-radius: 2em !important;
-         margin-left: 0.1rem;
-          margin-left: 0.1rem;
-          width:18vw;
-        aspect-ratio: 1.2/1;
-        padding: 2vw;
+        border-radius: 1.5em !important;
+         margin-left: 0.1rem !important;
+          margin-left: 0.1rem !important;
+          width:14vw !important; 
+        aspect-ratio: 1/1.1 !important; 
+        padding: 1.7vw !important;
              
     }
     .navbar > button > p {
-        font-size: 3vw;
-        line-height: 3vw;
+        font-size: 2.1vw !important;
+        line-height: 2vw !important;
     }
+    .navbar > svg {
+        min-width: 0.5rem !important;
+    } 
     #status {
         width: unset !important;
     }

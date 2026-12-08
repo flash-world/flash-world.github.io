@@ -275,7 +275,7 @@ hr {
 }
 a {
     padding: 5px;
-    color: gold;
+    color: #ffd700;
     text-decoration: underline;
     transition: 0.1s;
 }

@@ -7,11 +7,19 @@
   --background: #131210;
   --background-light: #2e2922;
   --background-dark: #100f0e;
-  --bs-body-bg: #131210;
   /* Text colors */
   --text-color: #fbfbfb;
   --text-color-light: #6b6b6b;
-
+  /* bootfap */
+  --bs-body-bg: #131210;
+  --bs-body-color: #fbfbfb;
+  --chat-background: #131210;
+  --chat-header-bg: #100f0e;
+  --chatroom-head-bg: #100f0e;
+  --controlbox-head-bg: #100f0e;
+  --message-box-bg: #131210;
+  --bs-tertiary-bg: #2e2922;
+  --bs-secondary-bg: #2e2922;
   /* Accent colors */
   --success-color: #0ac736;
   --warning-color: #ff5e00;

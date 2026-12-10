@@ -1,37 +1,102 @@
-.conversejs.theme-fw,
+.conversejs[data-bs-theme="fw"],
 .conversejs[data-converse-theme="fw"],
-.conversejs[data-bs-theme="fw"] {
-  /* Core palette */
-  --brand-primary: #fd9100;
-  --brand-secondary: #ffe033;
-  --background: #131210;
-  --background-light: #2e2922;
-  --background-dark: #100f0e;
-  --text-color: #fbfbfb;
-  --text-color-light: #6b6b6b;
-  --link-color: #ffd700;
-  --border-color: #f8cb17;
+converse-bg[data-bs-theme="fw"],
+converse-bg[data-converse-theme="fw"] {
+  /* Your Core Palette */
+  --fw-orange: #fd9100;
+  --fw-orange-rgb: 253, 145, 0;
+  --fw-yellow: #ffe033;
+  --fw-yellow-rgb: 255, 224, 51;
+  --fw-gold: #ffd700;
+  --fw-border: #f8cb17;
+  --fw-bg: #131210;
+  --fw-bg-rgb: 19, 18, 16;
+  --fw-bg-light: #2e2922;
+  --fw-bg-dark: #100f0e;
+  --fw-text: #fbfbfb;
+  --fw-text-muted: #6b6b6b;
+  --fw-green: #0ac736;
+  --fw-green-rgb: 10, 199, 54;
+  --fw-warning: #ff5e00;
+  --fw-red: #fe0000;
+  --fw-red-rgb: 254, 0, 0;
 
-  /* Status colors */
-  --success-color: #0ac736;
-  --warning-color: #ff5e00;
-  --error-color: #fe0000;
+  /* Converse v14 Required Base Variables */
+  --background-color: var(--fw-bg);
+  --background-color-rgb: var(--fw-bg-rgb);
+  --foreground-color: var(--fw-text);
+  --global-background-color: var(--fw-bg-dark);
 
-  /* Converse UI Backgrounds */
-  --global-background-color: var(--background-dark);
-  --chat-content-background-color: var(--background);
-  --chat-head-color: var(--background-dark);
-  --chatroom-head-color: var(--background-dark);
-  --controlbox-head-color: var(--background-dark);
-  --controlbox-pane-background-color: var(--background);
-  --message-box-background-color: var(--background);
-  --modal-background-color: var(--background-light);
-  --list-item-hover-color: var(--background-light);
+  --primary-color: var(--fw-orange) !important;
+  --primary-rgb: var(--fw-orange-rgb);
+  --primary-color-hover: var(--fw-yellow);
 
-  /* Bootstrap overrides */
-  --bs-body-bg: var(--background);
-  --bs-body-color: var(--text-color);
-  --bs-secondary-bg: var(--background-light);
-  --bs-tertiary-bg: var(--background-light);
-  --bs-border-color: var(--border-color);
+  --secondary-color: var(--fw-yellow) !important;
+  --secondary-rgb: var(--fw-yellow-rgb);
+  --secondary-color-hover: var(--fw-orange);
+
+  --success-color: var(--fw-green);
+  --success-color-rgb: var(--fw-green-rgb);
+  --danger-color: var(--fw-red);
+  --danger-color-rgb: var(--fw-red-rgb);
+  --warning-color: var(--fw-warning);
+  --info-color: var(--fw-gold);
+  --info-color-rgb: var(--fw-yellow-rgb);
+
+  /* Bootstrap / Converse v14 Overrides */
+  --converse-body-bg: var(--background-color);
+  --converse-body-bg-rgb: var(--background-color-rgb);
+  --converse-body-color: var(--foreground-color) !important;
+  --converse-secondary-bg: var(--fw-bg-light);
+  --converse-tertiary-bg: var(--fw-bg-light);
+  --converse-border-color: var(--fw-border);
+  --converse-highlight-color: var(--fw-yellow) !important;
+  --converse-link-color: var(--fw-gold) !important;
+  --converse-link-hover-color: var(--fw-yellow) !important;
+
+  /* Chat & Header Specific Variables */
+  --chat-status-away: var(--fw-warning);
+  --chat-status-busy: var(--fw-red);
+  --chat-status-offline: var(--fw-text-muted);
+  --chat-status-online: var(--fw-green);
+
+  --controlbox-color: var(--fw-orange);
+  --disabled-color: var(--fw-text-muted);
+  --error-color: var(--fw-red);
+  --focus-color: var(--fw-orange);
+  --heading-color: var(--fw-yellow);
+  --link-color: var(--fw-gold);
+  --link-color-hover: var(--fw-yellow);
+  --subdued-color: var(--fw-text-muted);
+  --selection-color: var(--fw-bg-light);
+  --highlight-color: var(--fw-bg-light);
+  --highlight-color-hover: var(--fw-bg-dark);
+
+  --chat-color: var(--fw-orange);
+  --chat-rgb: var(--fw-orange-rgb);
+  --chat-header-fg-color: var(--fw-yellow);
+  --chat-header-bg-color: var(--fw-bg-dark);
+
+  --muc-color: var(--fw-orange);
+  --muc-rgb: var(--fw-orange-rgb);
+  --muc-header-fg-color: var(--fw-yellow);
+  --muc-header-bg-color: var(--fw-bg-dark);
+
+  --headlines-color: var(--fw-gold);
+  --headlines-header-fg-color: var(--fw-gold);
+  --headlines-header-bg-color: var(--fw-bg-dark);
+  --brand-heading-color: var(--fw-orange);
+}
+
+/* Darken UI elements that use white/transparent surfaces */
+.conversejs[data-bs-theme="fw"] .list-group-item,
+.conversejs[data-converse-theme="fw"] .list-group-item {
+  --converse-list-group-color: var(--foreground-color);
+  --converse-list-group-bg: var(--background-color);
+}
+
+.conversejs[data-bs-theme="fw"] .modal-content,
+.conversejs[data-converse-theme="fw"] .modal-content {
+  --converse-modal-color: var(--foreground-color) !important;
+  --converse-modal-bg: var(--fw-bg-light) !important;
 }

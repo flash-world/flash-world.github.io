@@ -1,30 +1,37 @@
-.conversejs.theme-fw {
-  /* Primary colors */
+.conversejs.theme-fw,
+.conversejs[data-converse-theme="fw"],
+.conversejs[data-bs-theme="fw"] {
+  /* Core palette */
   --brand-primary: #fd9100;
   --brand-secondary: #ffe033;
-
-  /* Background colors */
   --background: #131210;
   --background-light: #2e2922;
   --background-dark: #100f0e;
-  /* Text colors */
   --text-color: #fbfbfb;
   --text-color-light: #6b6b6b;
-  /* bootfap */
-  --bs-body-bg: #131210;
-  --bs-body-color: #fbfbfb;
-  --chat-background: #131210;
-  --chat-header-bg: #100f0e;
-  --chatroom-head-bg: #100f0e;
-  --controlbox-head-bg: #100f0e;
-  --message-box-bg: #131210;
-  --bs-tertiary-bg: #2e2922;
-  --bs-secondary-bg: #2e2922;
-  /* Accent colors */
+  --link-color: #ffd700;
+  --border-color: #f8cb17;
+
+  /* Status colors */
   --success-color: #0ac736;
   --warning-color: #ff5e00;
   --error-color: #fe0000;
 
-  --link-color:#ffd700;
-  --border-color: #f8cb17;
+  /* Converse UI Backgrounds */
+  --global-background-color: var(--background-dark);
+  --chat-content-background-color: var(--background);
+  --chat-head-color: var(--background-dark);
+  --chatroom-head-color: var(--background-dark);
+  --controlbox-head-color: var(--background-dark);
+  --controlbox-pane-background-color: var(--background);
+  --message-box-background-color: var(--background);
+  --modal-background-color: var(--background-light);
+  --list-item-hover-color: var(--background-light);
+
+  /* Bootstrap overrides */
+  --bs-body-bg: var(--background);
+  --bs-body-color: var(--text-color);
+  --bs-secondary-bg: var(--background-light);
+  --bs-tertiary-bg: var(--background-light);
+  --bs-border-color: var(--border-color);
 }

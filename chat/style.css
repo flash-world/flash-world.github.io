@@ -115,7 +115,7 @@ max-width: 1024px;
 .navbar >  button  > p {
     color: white;
     font-family: sans-serif;
-    font-size: 18px;
+    font-size: 2vh;
 
      font-weight:900;
          padding: 0px !important;
